@@ -5,7 +5,7 @@
 - 📫 How to reach me:
      - Email: okorokingsley250@gmail.com
      - LinkedIn: https://www.linkedin.com/in/kingsley-okoro/
-     - Portfolio :- https://kezy.vercel.app
+     - Portfolio :- https://kezykeen.com
 
 <!---
 Kezykeen/Kezykeen is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
