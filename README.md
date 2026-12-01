@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @Kezykeen
-- 👀 I’m fascinated about Frontend Technologies
-- 🌱 I’m currently learning React-native.
-- 💞️ I’m looking to collaborate on any Frontend technology with particular preference for ReactJs.
+- 👀 I’m fascinated about Technology
+- 🌱 I’m currently learning Inference on AI.
+- 💞️ I’m looking to collaborate on any interesting Software project.
 - 📫 How to reach me:
-     - Email: okorokingsley250@gmail.com
+     - Email: kezykeen@gmail.com
      - LinkedIn: https://www.linkedin.com/in/kingsley-okoro/
      - Portfolio :- https://kezykeen.com
 
